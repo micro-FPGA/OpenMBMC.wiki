@@ -7,7 +7,8 @@ Features:
 * SLOW: device clock equals system clock divided by 4
 * Latency set to minimal, variable latency supported (not for APmemory devices)
 * Register auto-init (not for HyperFlash)
-* Avalon and AHBLite buses are supported 
+* Avalon and AHBLite buses are supported
+* IP Catalog ready for: AMD, Altera, and Lattice (Microchip need manual: "Create Core from HDL")
 
 Devices supported:
 * HyperRAM (latency set to 3) - tested on real devices
