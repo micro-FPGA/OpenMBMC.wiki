@@ -1,6 +1,6 @@
 OpenMBMC is a simple to use IP core for HyperBUS like memory devices.
 
-Features
+Features:
 * Single 32 bit accesses (no bursts)
 * 8 and 16 bit writes are supported
 * Works with any FPGA and any type of I/O bank
@@ -10,5 +10,8 @@ Features
 * Variable latency supported (not for APmemory devices)
 * Avalon and AHBLite buses are supported 
 
-
+Devices supported:
+* HyperRAM (latency set to 3) - tested on real devices
+* HyperFlash (latency set to 5) - tested in simulation only
+* OPI - support planned
 
