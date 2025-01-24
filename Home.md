@@ -8,6 +8,7 @@ Features:
 * SLOW: device clock equals system clock divided by 4
 * Latency set to minimal
 * Variable latency supported (not for APmemory devices)
+* Register auto-init (not for HyperFlash)
 * Avalon and AHBLite buses are supported 
 
 Devices supported:
