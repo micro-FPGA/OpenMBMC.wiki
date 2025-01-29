@@ -1,7 +1,13 @@
 OpenMBMC has been tested on several FPGA boards.
 
 # CR00107
-This board is used to test new functions. The board has one ISSI HyperRAM on-board and CRUVI-HS slot to add more boards.
+This board is used to test new functions. The board has one ISSI HyperRAM on-board and a CRUVI-HS slot to add HyperRAM/HyperFlash on add-on board.
 
 # CR00103-03
-This board is used to test Lattice versions of the IP core.
+This board is used to test Lattice versions of the IP core. The board has one Infineon HyperRAM on-board and a CRUVI-HS slot to add HyperRAM/HyperFlash on add-on board.
+
+**Special note to CR00103 users:** the on-board clock of 12MHz can only be used with the old version of the PLL IP Core. This older version 1.6.0 has been made available at this git repository it is in file PLL_1_6_0.zip please download and extract this file to the local disk. Then "install" the IP to Radiant and Propel. The locations to copy the files (the unzipped directory):
+[]lscc\propel[VERSION]\builder\rtf\ip\lifcl
+[]lscc\radiant[VERSION]\ip\lifcl
+
+
