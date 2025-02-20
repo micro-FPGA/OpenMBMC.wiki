@@ -1,5 +1,8 @@
 OpenMBMC has been tested on several FPGA boards.
 
+# AXE5000
+Board with Altera Agilex-5 and Winbond 1.2V 16MByte HyperRAM. Set Address bits to 24 to support 16MByte.
+
 # CR00107
 This board is used to test new functions. The board has one ISSI HyperRAM on-board and a CRUVI-HS slot to add HyperRAM/HyperFlash on add-on board.
 
