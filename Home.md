@@ -13,5 +13,5 @@ Features:
 Devices supported:
 * HyperRAM (latency set to 3) - tested on real devices
 * HyperFlash (latency set to 5) - tested in simulation only
-* OPI - support planned
+* OPI - fixed latency 3 - tested with APmemory device
 
